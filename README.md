@@ -20,7 +20,7 @@ A modern, responsive full-stack personal portfolio web application built with **
 - **Build Tool:** Vite
 - **Styling:** CSS3 / Responsive Layout and tailwind CSS
 - **API Integration:** RESTful API consumption via Environment Variables (`VITE_API_BASE_URL`)
-- **Back-end Architecture:** Paired with [PortfolioRckBackend](https://github.com/RAVIchandra1705/PortfolioRckBackend) (Java Spring Boot + JWT Authentication)
+- **Back-end Architecture:** Paired with [PortfolioRckBackend](https://github.com/RAVIchandra1705/Portfolio-Rck-Backend) (Java Spring Boot + JWT Authentication)
 
 ---
 
