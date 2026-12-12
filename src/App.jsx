@@ -57,7 +57,7 @@ function App() {
   useEffect(() => {
     const apiUrl = import.meta.env.VITE_API_BASE_URL;
     if (apiUrl) {
-      fetch(`${apiUrl}/api/assets`).catch(() => {});
+      fetch(`${apiUrl}/api/assets/file/7`, {method: 'HEAD'}).catch(() => {});
     }
   }, []);
 
